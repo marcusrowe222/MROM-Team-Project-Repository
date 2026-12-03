@@ -163,6 +163,12 @@ What I would make differently is I want to eventually have a device that functio
 
 Owen Mueller:
 
+This semester, I got better at doing design work before writing any code. On earlier projects I usually started building and let the structure build from there. On this project, I spent more time mapping out features, data flow, and what each part of the app needs to be done first. That made the scope clearer and showed me which parts were riskier.
+
+The decision I am most proud of is focusing on the collection side of the app instead of real time play tracking. Real time tracking would have brought in more hardware integration and live analytics, which would have stretched the project past what we could complete in the time given. The tradeoff is that we cannot give statistics for each individual song, only for a whole album/record. I think it was the right call for this project, but something I would want to do differently in the future is add that listening device. 
+
+The least certain parts of the design, for me, are the ESP device integration. While Marcus has experience with an ESP device, I do not have any experience. So I do not know for sure how the NFC reader will behave in practice, how reliable it is, and how much debugging it will take. 
+
 ---
 
 ## 8. Professional Biographies
